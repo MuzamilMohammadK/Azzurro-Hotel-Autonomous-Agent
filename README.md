@@ -1,2 +1,1 @@
-# CBIT
- Guests book, cancel, arrive, leave and send messages.
+# CBITPython-based autonomous hotel operations agent using REST APIs and event-driven automation.
